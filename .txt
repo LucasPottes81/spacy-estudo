@@ -1,0 +1,35 @@
+A biblioteca spaCy funciona como analise de texto, palavara e identifica oque ela é
+
+doc e sent para o spaCy:
+=> O objeto doc é o texto inteiro, como um capítulo de um livro.
+=> O doc.sents é o índice que te permite pegar esse capítulo e lê-lo frase por frase, em ordem.
+
+Oque é o Token?
+
+=> Em termos mais técnicos, um token é a menor unidade de um texto que tem significado para a análise. Geralmente, um token é:
+
+Uma palavra ("casa", "Python", "coragem")
+Um símbolo de pontuação (".", ",", "!")
+Um número ("2024", "10.5")
+Até mesmo um símbolo ou emoji ("$", "😊")
+
+O Processo: Tokenização
+=> O primeiro passo de qualquer análise de texto que um computador faz é a tokenização, que é o ato de quebrar uma frase ou um texto completo nesses "tijolos" individuais (os tokens).
+
+Exemplo prático:
+
+=> Para a frase: A vida quer coragem.
+O processo de tokenização a divide na seguinte lista de tokens:
+[ "A", "vida", "quer", "coragem", "." ]
+Cada item dessa lista é um token.
+
+Por que isso é tão importante?
+
+=> Um computador não consegue entender uma frase inteira de uma vez, da mesma forma que nós não lemos todas as palavras de um livro ao mesmo tempo.
+A tokenização é o primeiro passo crucial porque permite que o programa:
+
+1) Analise cada "tijolo" individualmente: Depois de quebrar o texto, o spaCy pode olhar para cada token e se perguntar: "Isso é um verbo? É um substantivo? Qual é o seu lema?".
+2) Entenda a estrutura da frase: Ao analisar os tokens em sequência e suas relações, o computador começa a entender a gramática e a estrutura da oração.
+3) Conte e quantifique: Permite contar a frequência de palavras, encontrar palavras-chave e fazer análises estatísticas sobre o texto.
+
+Em resumo, o token é a matéria-prima. Sem primeiro quebrar o texto em tokens, nenhuma análise mais avançada seria possível.
